@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Sitemap: https://sf-t3-1779642675702-133.maphoshirts.com/sitemap.xml
 
 Sitemap: https://mapo-web-27.maphoshirts.com/sitemap.xml
 Sitemap: https://mapo-web-27.maphoshirts.com/sitemap-pages.xml
